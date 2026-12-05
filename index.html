@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f6f1">
+    <meta name="description" content="Thoughtful tailoring and artisan embroidery, made for you in Thumatagere, Bangarpet.">
+    <title>Custom Stitch — Made with care, stitched for you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" data-view="home" aria-label="Custom Stitch home">
+        <span class="brand-mark" aria-hidden="true">cs</span>
+        <span class="brand-name">custom<span>stitch</span><small>THUMATAGERE · BANGARPET</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="home">Discover</button>
+        <button class="nav-link" data-view="services">Our services</button>
+        <button class="nav-link" data-view="about">Our story</button>
+        <button class="nav-link" data-view="location">Visit us</button>
+      </nav>
+      <div class="header-actions">
+        <div class="account-controls" id="account-controls" hidden>
+          <span class="account-name" id="account-name"></span>
+          <button class="sign-out-button" data-sign-out type="button">Sign out</button>
+        </div>
+        <button class="saved-shortcut" data-view="home" data-filter="Saved" aria-label="View saved designs">
+          <span aria-hidden="true">♡</span><span class="saved-label">Saved</span><span class="saved-count" id="saved-count">0</span>
+        </button>
+        <a class="header-contact" href="https://wa.me/917676075208?text=Hello%20Custom%20Stitch%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home" data-view="home">
+        <span class="brand-mark" aria-hidden="true">cs</span>
+        <span class="brand-name">custom<span>stitch</span><small>THUMATAGERE · BANGARPET</small></span>
+      </a>
+      <p>Made with care, stitched for you.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Thumatagere%2C%20Bangarpet%2C%20Karnataka" target="_blank" rel="noopener noreferrer">Thumatagere, Bangarpet, Karnataka ↗</a>
+      <span class="footer-copy">© <span id="year"></span> Custom Stitch</span>
+      <details class="image-credits">
+        <summary>Photo credits &amp; licenses</summary>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Bride_offering_her_respects_to_God_through_a_traditional_gesture_known_as_Namaskaram_(01)-1.jpg" target="_blank" rel="noopener noreferrer">Indian bridal portrait</a> — I. Mahesh / W. Carter, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Textile_exhibits_at_the_Indian_Museum,_Kolkata_02.jpg" target="_blank" rel="noopener noreferrer">Indian Museum textile</a> — Kritzolina, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Silk_saree_2.jpg" target="_blank" rel="noopener noreferrer">Silk saree</a> — Seratobikiba, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Green_brocade_silk_saree.jpg" target="_blank" rel="noopener noreferrer">Green brocade saree</a> — Sreekumar K. S., <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></li>
+          <li><a href="https://www.pexels.com/photo/pretty-women-wearing-sarees-7920188/" target="_blank" rel="noopener noreferrer">Women wearing traditional sarees</a> — Pexels stock photo, free to use</li>
+          <li><a href="https://www.pexels.com/photo/elegant-woman-in-orange-sari-with-traditional-attire-28943474/" target="_blank" rel="noopener noreferrer">Orange traditional saree</a> — Pexels stock photo, free to use</li>
+        </ul>
+      </details>
+    </footer>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <button class="mobile-link active" data-view="home"><span aria-hidden="true">⌂</span>Discover</button>
+      <button class="mobile-link" data-view="services"><span aria-hidden="true">✳</span>Services</button>
+      <button class="mobile-link" data-view="about"><span aria-hidden="true">✦</span>Our story</button>
+      <button class="mobile-link" data-view="location"><span aria-hidden="true">⌖</span>Visit</button>
+      <button class="mobile-link" data-view="contact"><span aria-hidden="true">↗</span>Contact</button>
+    </nav>
+
+    <a class="floating-whatsapp" href="https://wa.me/917676075208?text=Hello%20Custom%20Stitch%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with Custom Stitch on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7a12 12 0 0 0 5.8 1.5h.1c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.3-6.2-3.6-8.4ZM12.1 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 0 1-1.5-5.3c0-5.5 4.5-10 10-10 2.7 0 5.2 1.1 7.1 2.9a10 10 0 0 1 2.9 7.1c0 5.5-4.5 9.9-10.1 9.9Zm5.5-7.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.4-1.5-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4Z"/></svg>
+    </a>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <dialog class="design-dialog" id="design-dialog" aria-label="Design details">
+      <button class="dialog-close" data-close-dialog aria-label="Close design details">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
